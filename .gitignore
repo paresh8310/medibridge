@@ -1,0 +1,27 @@
+# Local secrets. Never commit these.
+.env
+.env.*
+!.env.example
+supabase/.env
+supabase/functions/.env
+
+# Dependencies and build output
+node_modules/
+dist/
+.vite/
+
+# Editor and OS files
+.DS_Store
+*.local
+Thumbs.db
+
+# Freebuff project state
+.freebuff/
+
+# Other local projects that are not part of this app
+puc-scoremate/
+
+# Keys and certificates
+*.pem
+*.key
+*.p12
