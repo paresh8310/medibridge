@@ -18,7 +18,7 @@ if (!supabaseConfigured) {
         margin: "80px auto",
         padding: "24px",
         lineHeight: 1.6,
-        color: "#0E4A32",
+        color: "#312e81",
       }}
     >
       <h1 style={{ fontSize: "20px", marginBottom: "12px" }}>

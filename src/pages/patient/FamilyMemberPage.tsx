@@ -284,7 +284,7 @@ export function FamilyMemberPage() {
                       <QRCodeSVG
                         value={absoluteUrl(doctorAccessPath(grant.code))}
                         size={84}
-                        fgColor="#0E4A32"
+                        fgColor="#1e1b4b"
                         level="M"
                       />
                     </div>

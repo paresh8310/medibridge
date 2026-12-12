@@ -28,7 +28,7 @@ export function Logo({
           <path
             d="M8 18h4l2-5 3 9 2.5-4H24"
             fill="none"
-            stroke="#3FCD8C"
+            stroke="#2dd4bf"
             strokeWidth="2.2"
             strokeLinecap="round"
             strokeLinejoin="round"

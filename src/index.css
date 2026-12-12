@@ -5,34 +5,36 @@
     "Noto Sans Kannada Variable", ui-sans-serif,
     system-ui, -apple-system, "Segoe UI", sans-serif;
 
-  --color-canvas: #f4faf6;
+  --color-canvas: #f5f7fe;
 
-  --color-brand-50: #edf8f1;
-  --color-brand-100: #d6efdf;
-  --color-brand-200: #b0e0c4;
-  --color-brand-300: #7fcda3;
-  --color-brand-400: #4bb37f;
-  --color-brand-500: #1f8f5f;
-  --color-brand-600: #187a50;
-  --color-brand-700: #136341;
-  --color-brand-800: #0e4a32;
-  --color-brand-900: #0a3524;
+  /* Indigo: main colour for text, buttons and the dark panels. */
+  --color-brand-50: #eef2ff;
+  --color-brand-100: #e0e7ff;
+  --color-brand-200: #c7d2fe;
+  --color-brand-300: #a5b4fc;
+  --color-brand-400: #818cf8;
+  --color-brand-500: #6366f1;
+  --color-brand-600: #4f46e5;
+  --color-brand-700: #4338ca;
+  --color-brand-800: #312e81;
+  --color-brand-900: #1e1b4b;
 
-  --color-accent-50: #ecfbf3;
-  --color-accent-100: #d2f6e3;
-  --color-accent-200: #a7ebc9;
-  --color-accent-300: #6fdfab;
-  --color-accent-400: #3fcd8c;
-  --color-accent-500: #22b573;
-  --color-accent-600: #17955c;
-  --color-accent-700: #12764a;
+  /* Teal: small highlights and icons. */
+  --color-accent-50: #f0fdfa;
+  --color-accent-100: #ccfbf1;
+  --color-accent-200: #99f6e4;
+  --color-accent-300: #5eead4;
+  --color-accent-400: #2dd4bf;
+  --color-accent-500: #14b8a6;
+  --color-accent-600: #0d9488;
+  --color-accent-700: #0f766e;
 
-  --shadow-card: 0 1px 2px rgba(14, 74, 50, 0.05),
-    0 10px 30px -20px rgba(14, 74, 50, 0.38);
-  --shadow-float: 0 30px 60px -32px rgba(14, 74, 50, 0.42),
-    0 2px 8px rgba(14, 74, 50, 0.06);
-  --shadow-hover: 0 20px 44px -26px rgba(14, 74, 50, 0.48),
-    0 2px 6px rgba(14, 74, 50, 0.06);
+  --shadow-card: 0 1px 2px rgba(30, 27, 75, 0.05),
+    0 10px 30px -20px rgba(30, 27, 75, 0.34);
+  --shadow-float: 0 30px 60px -32px rgba(30, 27, 75, 0.38),
+    0 2px 8px rgba(30, 27, 75, 0.06);
+  --shadow-hover: 0 20px 44px -26px rgba(30, 27, 75, 0.42),
+    0 2px 6px rgba(30, 27, 75, 0.06);
 }
 
 @layer base {
@@ -95,16 +97,16 @@
   .grid-lines {
     background-image: linear-gradient(
         to right,
-        rgba(14, 74, 50, 0.055) 1px,
+        rgba(49, 46, 129, 0.06) 1px,
         transparent 1px
       ),
-      linear-gradient(to bottom, rgba(14, 74, 50, 0.055) 1px, transparent 1px);
+      linear-gradient(to bottom, rgba(49, 46, 129, 0.06) 1px, transparent 1px);
     background-size: 52px 52px;
   }
 
   .dot-grid {
     background-image: radial-gradient(
-      rgba(14, 74, 50, 0.13) 1px,
+      rgba(49, 46, 129, 0.13) 1px,
       transparent 1px
     );
     background-size: 20px 20px;

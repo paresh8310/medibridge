@@ -17,11 +17,11 @@ const base =
 
 const variants: Record<Variant, string> = {
   primary:
-    "bg-gradient-to-b from-brand-700 to-brand-900 text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.14),0_10px_24px_-14px_rgba(14,74,50,0.75)] hover:from-brand-600 hover:to-brand-800",
+    "bg-gradient-to-b from-brand-600 to-brand-800 text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.16),0_10px_24px_-14px_rgba(49,46,129,0.7)] hover:from-brand-500 hover:to-brand-700",
   secondary:
-    "bg-gradient-to-b from-brand-500 to-brand-600 text-white shadow-[0_10px_24px_-16px_rgba(31,143,95,0.9)] hover:from-brand-400 hover:to-brand-500",
+    "bg-gradient-to-b from-brand-500 to-brand-600 text-white shadow-[0_10px_24px_-16px_rgba(99,102,241,0.9)] hover:from-brand-400 hover:to-brand-500",
   accent:
-    "bg-gradient-to-b from-accent-400 to-accent-500 text-brand-900 shadow-[0_10px_24px_-16px_rgba(34,181,115,0.9)] hover:from-accent-300 hover:to-accent-400",
+    "bg-gradient-to-b from-accent-300 to-accent-500 text-brand-900 shadow-[0_10px_24px_-16px_rgba(20,184,166,0.9)] hover:from-accent-200 hover:to-accent-400",
   outline:
     "border border-slate-300 bg-white text-brand-800 hover:border-brand-300 hover:bg-brand-50",
   ghost: "text-slate-600 hover:bg-slate-100 hover:text-brand-800",

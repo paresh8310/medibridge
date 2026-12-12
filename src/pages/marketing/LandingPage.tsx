@@ -193,7 +193,7 @@ export function LandingPage() {
 
             {/* App preview. Shows at a glance what the product does. */}
             <div className="animate-pop relative mx-auto w-full max-w-[440px] lg:mx-0 lg:max-w-none">
-              <div className="pointer-events-none absolute -inset-8 -z-10 rounded-[2.5rem] bg-[radial-gradient(65%_60%_at_55%_30%,rgba(63,205,140,0.22),transparent_72%)]" />
+              <div className="pointer-events-none absolute -inset-8 -z-10 rounded-[2.5rem] bg-[radial-gradient(65%_60%_at_55%_30%,rgba(45,212,191,0.22),transparent_72%)]" />
 
               <div className="relative rounded-3xl border border-slate-200/80 bg-white/90 p-4 shadow-float backdrop-blur sm:p-5">
                 <div className="flex items-center justify-between gap-3 border-b border-slate-100 pb-3">
@@ -410,7 +410,7 @@ export function LandingPage() {
                 <li key={step.titleKey} className="relative">
                   <div className="hover-lift relative h-full rounded-2xl border border-slate-200/80 bg-white p-6 shadow-card hover:border-brand-200">
                     <div className="flex items-center justify-between">
-                      <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-800 text-accent-300 shadow-sm">
+                      <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-brand-600 to-brand-900 text-accent-300 shadow-sm">
                         <step.icon className="h-5 w-5" aria-hidden />
                       </div>
                       <span className="text-[11px] font-semibold tabular-nums text-slate-300">
@@ -466,7 +466,7 @@ export function LandingPage() {
             </div>
 
             <div className="relative mx-auto w-full max-w-md">
-              <div className="pointer-events-none absolute -inset-8 -z-10 rounded-[2rem] bg-[radial-gradient(60%_60%_at_60%_30%,rgba(63,205,140,0.16),transparent_70%)]" />
+              <div className="pointer-events-none absolute -inset-8 -z-10 rounded-[2rem] bg-[radial-gradient(60%_60%_at_60%_30%,rgba(99,102,241,0.16),transparent_70%)]" />
 
               <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-float sm:p-6">
                 <div className="flex items-start justify-between gap-3">

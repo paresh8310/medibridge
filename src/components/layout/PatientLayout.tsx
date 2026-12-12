@@ -88,7 +88,7 @@ function SidebarContent({ onNavigate }: { onNavigate?: () => void }) {
                     cn(
                       "group flex min-h-11 items-center gap-3 rounded-xl px-3 py-3 text-[13.5px] font-medium transition-all duration-200",
                       isActive
-                        ? "bg-gradient-to-r from-brand-800 to-brand-700 text-white shadow-[0_10px_20px_-16px_rgba(14,74,50,0.95)]"
+                        ? "bg-gradient-to-r from-brand-800 to-brand-700 text-white shadow-[0_10px_20px_-16px_rgba(49,46,129,0.9)]"
                         : "text-slate-600 hover:translate-x-0.5 hover:bg-brand-50 hover:text-brand-800",
                     )
                   }

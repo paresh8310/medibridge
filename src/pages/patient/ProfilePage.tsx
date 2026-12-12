@@ -276,7 +276,7 @@ export function ProfilePage() {
                     <QRCodeSVG
                       value={absoluteUrl(emergencyPath(emergency.token))}
                       size={104}
-                      fgColor="#0E4A32"
+                      fgColor="#1e1b4b"
                       level="M"
                     />
                   </div>

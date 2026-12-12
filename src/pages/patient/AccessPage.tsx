@@ -478,7 +478,7 @@ export function AccessPage() {
                     value={absoluteUrl(doctorAccessPath(created.code))}
                     size={168}
                     bgColor="#ffffff"
-                    fgColor="#0E4A32"
+                    fgColor="#1e1b4b"
                     level="M"
                   />
                 </div>
