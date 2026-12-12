@@ -3,10 +3,10 @@ import { Card } from "./Card";
 import { cn } from "../../lib/utils";
 
 const tones = {
-  navy: "bg-gradient-to-br from-brand-600 to-brand-900 text-white ring-brand-900/10",
-  blue: "bg-gradient-to-br from-brand-400 to-brand-600 text-white ring-brand-600/20",
-  cyan: "bg-gradient-to-br from-accent-300 to-accent-600 text-white ring-accent-600/20",
-  amber: "bg-gradient-to-br from-amber-300 to-amber-500 text-amber-900 ring-amber-600/20",
+  navy: "bg-brand-50 text-brand-700 ring-brand-200",
+  blue: "bg-brand-100 text-brand-700 ring-brand-200",
+  cyan: "bg-accent-50 text-accent-700 ring-accent-200",
+  amber: "bg-amber-50 text-amber-700 ring-amber-200",
 };
 
 export function StatCard({
