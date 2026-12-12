@@ -31,6 +31,8 @@
     0 10px 30px -20px rgba(14, 74, 50, 0.38);
   --shadow-float: 0 30px 60px -32px rgba(14, 74, 50, 0.42),
     0 2px 8px rgba(14, 74, 50, 0.06);
+  --shadow-hover: 0 20px 44px -26px rgba(14, 74, 50, 0.48),
+    0 2px 6px rgba(14, 74, 50, 0.06);
 }
 
 @layer base {
@@ -123,6 +125,47 @@
   .animate-fade {
     animation: fade 0.4s ease-out both;
   }
+
+  /* Page change inside the app shell. */
+  .animate-page {
+    animation: page-in 0.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .animate-pop {
+    animation: pop 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  /* Slow drift for the soft background blobs. */
+  .animate-float {
+    animation: float 9s ease-in-out infinite;
+  }
+
+  /* Children rise one after another. */
+  .stagger > * {
+    animation: rise 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+  .stagger > *:nth-child(1) { animation-delay: 0.04s; }
+  .stagger > *:nth-child(2) { animation-delay: 0.1s; }
+  .stagger > *:nth-child(3) { animation-delay: 0.16s; }
+  .stagger > *:nth-child(4) { animation-delay: 0.22s; }
+  .stagger > *:nth-child(5) { animation-delay: 0.28s; }
+  .stagger > *:nth-child(6) { animation-delay: 0.34s; }
+  .stagger > *:nth-child(7) { animation-delay: 0.4s; }
+  .stagger > *:nth-child(8) { animation-delay: 0.46s; }
+
+  /* Card that lifts a little under the pointer. */
+  .hover-lift {
+    transition:
+      transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 0.28s ease,
+      border-color 0.28s ease,
+      background-color 0.28s ease;
+    will-change: transform;
+  }
+  .hover-lift:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-hover);
+  }
 }
 
 @keyframes rise {
@@ -145,12 +188,51 @@
   }
 }
 
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.995);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0, -18px, 0) scale(1.04);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
   .animate-rise,
-  .animate-fade {
+  .animate-fade,
+  .animate-page,
+  .animate-pop,
+  .animate-float,
+  .stagger > * {
     animation: none;
+  }
+  .hover-lift:hover {
+    transform: none;
   }
 }

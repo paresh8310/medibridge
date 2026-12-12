@@ -139,8 +139,8 @@ export function LandingPage() {
         <section className="relative overflow-hidden pb-16 pt-10 sm:pb-24 sm:pt-16">
           <div className="pointer-events-none absolute inset-0 -z-10">
             <div className="grid-lines absolute inset-x-0 top-0 h-[520px] [mask-image:linear-gradient(to_bottom,black,transparent)] opacity-70" />
-            <div className="absolute -right-32 -top-24 h-[420px] w-[420px] rounded-full bg-accent-200/25 blur-[110px]" />
-            <div className="absolute -left-40 top-40 h-[360px] w-[360px] rounded-full bg-brand-200/30 blur-[110px]" />
+            <div className="animate-float absolute -right-32 -top-24 h-[420px] w-[420px] rounded-full bg-accent-200/25 blur-[110px]" />
+            <div className="animate-float absolute -left-40 top-40 h-[360px] w-[360px] rounded-full bg-brand-200/30 blur-[110px] [animation-delay:-4s]" />
           </div>
 
           <div className="page-container grid items-center gap-14 lg:grid-cols-[1.05fr_1fr] lg:gap-10">
@@ -191,6 +191,94 @@ export function LandingPage() {
               <p className="mt-5 text-[11.5px] text-slate-400">{t("landing.phaseNote")}</p>
             </div>
 
+            {/* App preview. Shows at a glance what the product does. */}
+            <div className="animate-pop relative mx-auto w-full max-w-[440px] lg:mx-0 lg:max-w-none">
+              <div className="pointer-events-none absolute -inset-8 -z-10 rounded-[2.5rem] bg-[radial-gradient(65%_60%_at_55%_30%,rgba(63,205,140,0.22),transparent_72%)]" />
+
+              <div className="relative rounded-3xl border border-slate-200/80 bg-white/90 p-4 shadow-float backdrop-blur sm:p-5">
+                <div className="flex items-center justify-between gap-3 border-b border-slate-100 pb-3">
+                  <div className="flex min-w-0 items-center gap-2.5">
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-brand-600 to-brand-900 text-[11px] font-semibold text-white">
+                      AR
+                    </span>
+                    <div className="min-w-0">
+                      <p className="truncate text-[12px] font-semibold text-brand-800">
+                        {t("landing.shareCardTitle")}
+                      </p>
+                      <p className="truncate text-[10.5px] text-slate-400">
+                        {t("landing.shareCardSharedWith")}: Dr. Meera Iyer
+                      </p>
+                    </div>
+                  </div>
+                  <Badge tone="green" withDot>
+                    {t("common.active")}
+                  </Badge>
+                </div>
+
+                <div className="stagger mt-3 space-y-2">
+                  {[
+                    { name: "Cardiology consultation note", date: "21 Jul 2026" },
+                    { name: "Complete blood count", date: "18 Nov 2026" },
+                    { name: "Lipid profile & HbA1c", date: "14 Sep 2026" },
+                  ].map((doc) => (
+                    <div
+                      key={doc.name}
+                      className="flex items-center gap-3 rounded-xl border border-slate-100 bg-slate-50/70 px-3 py-2.5"
+                    >
+                      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-white text-brand-500 ring-1 ring-slate-200">
+                        <FileText className="h-3.5 w-3.5" />
+                      </span>
+                      <div className="min-w-0 flex-1">
+                        <p className="truncate text-[12px] font-medium text-brand-800">{doc.name}</p>
+                        <p className="text-[10.5px] text-slate-400">{doc.date}</p>
+                      </div>
+                      <Check className="h-3.5 w-3.5 text-accent-600" aria-hidden />
+                    </div>
+                  ))}
+                </div>
+
+                <div className="mt-4 flex items-center gap-3 rounded-xl border border-brand-100 bg-brand-50/60 p-3">
+                  <div className="grid h-11 w-11 shrink-0 grid-cols-5 grid-rows-5 gap-0.5 rounded-md bg-white p-1 ring-1 ring-slate-200">
+                    {Array.from({ length: 25 }).map((_, index) => (
+                      <span
+                        key={index}
+                        className={`rounded-[1px] ${
+                          [0, 1, 3, 4, 5, 9, 10, 12, 14, 15, 19, 20, 21, 23, 24].includes(index)
+                            ? "bg-brand-800"
+                            : "bg-transparent"
+                        }`}
+                      />
+                    ))}
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <div className="flex items-center justify-between gap-2">
+                      <p className="text-[11px] font-semibold text-brand-800">
+                        {t("landing.shareCardQr")}
+                      </p>
+                      <span className="text-[10px] font-semibold tabular-nums text-slate-400">
+                        9:58
+                      </span>
+                    </div>
+                    <div className="mt-1.5 h-1 w-full overflow-hidden rounded-full bg-brand-100">
+                      <div className="h-full w-[62%] rounded-full bg-accent-500" />
+                    </div>
+                    <p className="mt-1.5 truncate text-[10.5px] text-slate-500">
+                      {t("landing.shareCardQrNote")}
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="absolute -bottom-5 -left-3 hidden items-center gap-2.5 rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 shadow-float sm:flex">
+                <ShieldCheck className="h-4 w-4 text-accent-600" />
+                <div>
+                  <p className="text-[10.5px] font-semibold text-brand-800">
+                    {t("landing.shareCardRevoked")}
+                  </p>
+                  <p className="text-[9px] text-slate-400">{t("landing.shareCardRevokedNote")}</p>
+                </div>
+              </div>
+            </div>
           </div>
 
           <div className="page-container mt-16 sm:mt-20">
@@ -268,11 +356,11 @@ export function LandingPage() {
               </p>
             </div>
 
-            <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-6">
+            <div className="stagger mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-6">
               {FEATURES.map((feature, index) => (
                 <article
                   key={feature.titleKey}
-                  className={`group rounded-2xl border border-slate-200/80 bg-canvas/60 p-6 transition-colors hover:border-brand-200 hover:bg-white ${
+                  className={`hover-lift group rounded-2xl border border-slate-200/80 bg-canvas/60 p-6 hover:border-brand-200 hover:bg-white ${
                     index < 3 ? "lg:col-span-2" : "lg:col-span-3"
                   }`}
                 >
@@ -320,7 +408,7 @@ export function LandingPage() {
               />
               {STEPS.map((step, index) => (
                 <li key={step.titleKey} className="relative">
-                  <div className="relative rounded-2xl border border-slate-200/80 bg-white p-6 shadow-card">
+                  <div className="hover-lift relative h-full rounded-2xl border border-slate-200/80 bg-white p-6 shadow-card hover:border-brand-200">
                     <div className="flex items-center justify-between">
                       <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-800 text-accent-300 shadow-sm">
                         <step.icon className="h-5 w-5" aria-hidden />
@@ -489,7 +577,7 @@ export function LandingPage() {
             </div>
 
             <div className="grid gap-4 sm:grid-cols-2">
-              <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-card">
+              <div className="hover-lift rounded-2xl border border-slate-200 bg-white p-5 shadow-card hover:border-brand-200">
                 <p className="text-[10.5px] font-semibold uppercase tracking-[0.12em] text-slate-400">
                   {t("landing.includedTitle")}
                 </p>
@@ -502,7 +590,7 @@ export function LandingPage() {
                   ))}
                 </ul>
               </div>
-              <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-card sm:mt-8">
+              <div className="hover-lift rounded-2xl border border-slate-200 bg-white p-5 shadow-card hover:border-brand-200 sm:mt-8">
                 <p className="text-[10.5px] font-semibold uppercase tracking-[0.12em] text-slate-400">
                   {t("landing.notIncludedTitle")}
                 </p>

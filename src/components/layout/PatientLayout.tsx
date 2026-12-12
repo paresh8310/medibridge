@@ -86,10 +86,10 @@ function SidebarContent({ onNavigate }: { onNavigate?: () => void }) {
                   onClick={onNavigate}
                   className={({ isActive }) =>
                     cn(
-                      "group flex min-h-11 items-center gap-3 rounded-xl px-3 py-3 text-[13.5px] font-medium transition-colors",
+                      "group flex min-h-11 items-center gap-3 rounded-xl px-3 py-3 text-[13.5px] font-medium transition-all duration-200",
                       isActive
-                        ? "bg-brand-800 text-white shadow-sm"
-                        : "text-slate-600 hover:bg-brand-50 hover:text-brand-800",
+                        ? "bg-gradient-to-r from-brand-800 to-brand-700 text-white shadow-[0_10px_20px_-16px_rgba(14,74,50,0.95)]"
+                        : "text-slate-600 hover:translate-x-0.5 hover:bg-brand-50 hover:text-brand-800",
                     )
                   }
                 >
@@ -304,7 +304,10 @@ export function PatientLayout() {
         </header>
 
         <main className="mx-auto w-full max-w-[1220px] px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
-          <Outlet />
+          {/* New key on each route change, so the page fades and rises in. */}
+          <div key={location.pathname} className="animate-page">
+            <Outlet />
+          </div>
         </main>
 
         <footer className="border-t border-slate-200/70 px-4 py-5 sm:px-8">

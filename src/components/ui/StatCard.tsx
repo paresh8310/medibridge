@@ -3,10 +3,10 @@ import { Card } from "./Card";
 import { cn } from "../../lib/utils";
 
 const tones = {
-  navy: "bg-brand-50 text-brand-700 ring-brand-100",
-  blue: "bg-brand-500/10 text-brand-600 ring-brand-500/15",
-  cyan: "bg-accent-50 text-accent-600 ring-accent-500/20",
-  amber: "bg-amber-50 text-amber-600 ring-amber-500/20",
+  navy: "bg-gradient-to-br from-brand-600 to-brand-900 text-white ring-brand-900/10",
+  blue: "bg-gradient-to-br from-brand-400 to-brand-600 text-white ring-brand-600/20",
+  cyan: "bg-gradient-to-br from-accent-300 to-accent-600 text-white ring-accent-600/20",
+  amber: "bg-gradient-to-br from-amber-300 to-amber-500 text-amber-900 ring-amber-600/20",
 };
 
 export function StatCard({
@@ -25,7 +25,7 @@ export function StatCard({
   action?: React.ReactNode;
 }) {
   return (
-    <Card className="p-5">
+    <Card className="hover-lift p-5 hover:border-brand-200">
       <div className="flex items-start justify-between gap-3">
         <div
           className={cn(

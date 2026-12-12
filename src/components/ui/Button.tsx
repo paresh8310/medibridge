@@ -13,12 +13,15 @@ type Variant =
 type Size = "sm" | "md" | "lg" | "icon";
 
 const base =
-  "inline-flex shrink-0 items-center justify-center gap-2 rounded-xl font-medium transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500/40 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-55";
+  "inline-flex shrink-0 items-center justify-center gap-2 rounded-xl font-medium transition-[background-color,background-image,border-color,color,box-shadow,transform] duration-200 ease-out hover:-translate-y-px active:translate-y-0 active:scale-[0.985] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500/40 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-55";
 
 const variants: Record<Variant, string> = {
-  primary: "bg-brand-800 text-white shadow-sm hover:bg-brand-900",
-  secondary: "bg-brand-500 text-white shadow-sm hover:bg-brand-600",
-  accent: "bg-accent-500 text-brand-900 shadow-sm hover:bg-accent-400",
+  primary:
+    "bg-gradient-to-b from-brand-700 to-brand-900 text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.14),0_10px_24px_-14px_rgba(14,74,50,0.75)] hover:from-brand-600 hover:to-brand-800",
+  secondary:
+    "bg-gradient-to-b from-brand-500 to-brand-600 text-white shadow-[0_10px_24px_-16px_rgba(31,143,95,0.9)] hover:from-brand-400 hover:to-brand-500",
+  accent:
+    "bg-gradient-to-b from-accent-400 to-accent-500 text-brand-900 shadow-[0_10px_24px_-16px_rgba(34,181,115,0.9)] hover:from-accent-300 hover:to-accent-400",
   outline:
     "border border-slate-300 bg-white text-brand-800 hover:border-brand-300 hover:bg-brand-50",
   ghost: "text-slate-600 hover:bg-slate-100 hover:text-brand-800",

@@ -68,8 +68,8 @@ export function AuthLayout({
       <aside className="relative hidden overflow-hidden bg-brand-800 px-12 py-10 lg:flex lg:flex-col lg:justify-between">
         <div className="pointer-events-none absolute inset-0 opacity-[0.14]">
           <div className="grid-lines absolute inset-0" />
-          <div className="absolute -right-24 top-10 h-80 w-80 rounded-full bg-accent-400 blur-[110px]" />
-          <div className="absolute -left-24 bottom-0 h-72 w-72 rounded-full bg-brand-400 blur-[100px]" />
+          <div className="animate-float absolute -right-24 top-10 h-80 w-80 rounded-full bg-accent-400 blur-[110px]" />
+          <div className="animate-float absolute -left-24 bottom-0 h-72 w-72 rounded-full bg-brand-400 blur-[100px] [animation-delay:-3s]" />
         </div>
 
         <div className="relative">
@@ -120,7 +120,7 @@ export function AuthLayout({
         </div>
 
         <div className="flex flex-1 items-center justify-center px-5 py-10 sm:px-8">
-          <div className={cn("w-full", maxWidth)}>
+          <div className={cn("animate-page w-full", maxWidth)}>
             <h1 className="text-[26px] font-semibold leading-tight text-brand-800 sm:text-[30px]">
               {heading}
             </h1>
